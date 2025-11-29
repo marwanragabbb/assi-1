@@ -1,0 +1,74 @@
+
+
+
+
+1 
+for each
+ Works only on arrays
+ Cannot use break or continue
+ Does not work well with await (does not wait).
+ Good for simple synchronous iterations
+
+for of
+
+ Works on any iterable (Array, Set, Map, String...)
+ Supports break, continue, return
+ Works perfectly with await
+ Best for controlled loops and async operations
+
+
+
+2
+
+Hoisting: JavaScript moves variable and function declarations to the top of their scope
+
+var is hoisted and initialized as undefined
+ Function declarations are fully hoisted (you can call them before writing them)
+let and const are hoisted but not initialized
+
+Temporal Dead Zone
+The period between the start of a scope and the line where a letandconst variable is initialized.
+Accessing the variable in this zone =ReferenceError
+
+
+
+
+3
+==loose equality, performs type coercion
+===  strict equality, compares type and value with no coercion.
+
+
+
+
+
+4
+
+try executes code
+catch handles errors so the program doesn’t crash
+finally always runs.
+
+In async
+
+try-catch catches errors only when using await.
+ If a promise fails without await, you must use .catch().
+
+Importance:
+Prevents app crashes, handles network \IO errors, and allows clean error management in async code.
+
+
+
+5
+
+Type Conversion (explicit):
+You manually convert the type.
+Examples: `Number("5")`, `String(10)`, `Boolean(0)`.
+
+Type Coercion (implicit):
+JavaScript converts types automatically during operations.
+Examples:
+
+* `"5" + 1 → "6"`
+* `"5" - 1 → 4`
+* `0 == "" → true`
+
+
